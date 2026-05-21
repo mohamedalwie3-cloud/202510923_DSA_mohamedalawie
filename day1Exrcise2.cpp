@@ -1,18 +1,36 @@
 #include <iostream>
+
 using namespace std;
 
-int main()
-{
-    // 2D Array with 4 rows and 3 columns as shown in your sheet
-    int rollNumbers[4][3] = { {1, 1, 1}, {2, 2, 2}, {3, 3, 3}, {4, 4, 4} };
-    
-    // Nested loops to print the array elements
-    for (int i = 0; i < 4; i++) {
-        for (int j = 0; j < 3; j++) {
-            cout << rollNumbers[i][j] << " ";
+// Function to display the 2D array
+void showNumbers(int numbers[][3], int rows) {
+
+    for (int row = 0; row < rows; row++) {
+
+        for (int column = 0; column < 3; column++) {
+
+            cout << numbers[row][column] << " ";
         }
+
         cout << endl;
     }
-    
+}
+
+int main() {
+
+    // Declaring and initializing the array
+    int numbers[4][3] = {
+        {1, 1, 1},
+        {2, 2, 2},
+        {3, 3, 3},
+        {4, 4, 4}
+    };
+
+    cout << "Displaying Array Values" << endl;
+    cout << "-----------------------" << endl;
+
+    // Calling function
+    showNumbers(numbers, 4);
+
     return 0;
 }
